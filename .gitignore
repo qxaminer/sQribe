@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Model weights (too large for git)
+.paddleocr-cache/
+*.pdparams
+*.pdmodel
+
+# Env
+.env
+
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride

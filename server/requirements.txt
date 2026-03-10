@@ -1,0 +1,6 @@
+paddlepaddle==3.3.0
+paddleocr
+fastapi
+uvicorn[standard]
+pillow
+python-multipart
